@@ -33,12 +33,6 @@ Brak kroku budowania: to statyczny HTML/CSS/JS plus jedna funkcja Netlify.
 
 Ceny i produkty zmienia się w `data/products.json`. Zdjęcie produktu wrzuć do `img/` (WebP, ok. 1100 px szerokości) i wpisz ścieżkę w polu `img`. Pole `alt` to opcjonalne drugie zdjęcie widoczne po najechaniu. Pozycje z `"from": true` (kompozycje, wieńce) mają cenę „od” i są opłacane przy odbiorze, po rozmowie.
 
-## Do uzupełnienia (TODO)
+## Status
 
-- Logo w oryginalnej jakości (teraz miniatura z Facebooka: `img/logo-temp.png`)
-- Zgoda kwiaciarni na użycie zdjęć z Facebooka i Google
-- Ceny, nazwy i dopłaty za wielkość w `data/products.json` (teraz robocze)
-- Koszt i strefa dostawy (teraz 20 zł)
-- Godziny otwarcia w sekcji kontakt
-- Uzupełnić i dać do sprawdzenia prawnikowi `regulamin.html` i `polityka-prywatnosci.html` (dane firmy, NIP, e-mail, strefa dostawy)
-- Po podpięciu domeny: pełne adresy w `og:image` i `sitemap.xml`
+Wersja zastąpiona przez rebranding AM Flowers (repo `AM_flowers`).
